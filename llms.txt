@@ -1,0 +1,14 @@
+# mp4-core
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [mp4-core](https://docs.rs/mp4-core): v?, 
+
+## Docs
+
+- [mp4-core site](https://mp4-core.wyattau.com/)
+- [Source](https://github.com/WyattAu/mp4-core)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
